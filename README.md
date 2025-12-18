@@ -24,17 +24,6 @@ A modern, feature-rich Flutter application designed to help users learn and expl
 - [Author](#-author)
 - [Acknowledgments](#-acknowledgments)
 
-## 📸 Screenshots
-
-> **Note**: Add screenshots of your app here to showcase the UI and features.
-
-<!-- 
-Add screenshots like this:
-![Home Screen](screenshots/home.png)
-![Chemical Details](screenshots/chemical-details.png)
-![Quiz Screen](screenshots/quiz.png)
-![Settings](screenshots/settings.png)
--->
 
 ## ✨ Features
 
